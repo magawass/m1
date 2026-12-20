@@ -222,8 +222,8 @@
       "Social/Life": false
     }
   },
-  "dayPasswordEnabled": false,
-  "odlPasswordEnabled": false,
+  "dayPasswordEnabled": true,
+  "odlPasswordEnabled": true,
   "sneColumnVisible": false,
   "sexColumnVisible": false,
   "setupPassword": "1972",
@@ -958,6 +958,6 @@
     "passwordGen": true,
     "pasteGrades": false
   },
-  "hideReaccessSetup": true,
-  "hideVoiceEntry": false
+  "adminSetupEntryEnabled": false,
+  "hideReaccessSetup": true
 }
