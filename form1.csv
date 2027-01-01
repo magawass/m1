@@ -1,5 +1,5 @@
 STUDENT'S NAME,Exam Number,Sex,Date of Birth,SN,Agriculture,Bible Knowledge,Biology,Chemistry,Chichewa,English,Geography,History,Mathematics,Physics,Social/Life
-Alfred Memory,J8047/001,,,,16,14,,,26,,,12,,8,20
+Alfred Memory,J8047/001,,,,16,14,,,26,,,12,3,8,20
 Andiseno Vanessa,J8047/002,,,,22,5,,,33,,,28,0,7,19
 Banda Edina,J8047/003,,,,12,,,,30,,,,,,3
 Banda Lucia,J8047/004,,,,,6,,,28,,,13,,10,7
@@ -19,7 +19,7 @@ Dominic Trizer,J8047/017,,,,14,11,,,39,,,20,,9,
 Edwin Alinet,J8047/018,,,,33,23,,,33,,,31,12,8,25
 Ferenad Brenda,J8047/019,,,,22,,,,46,,,38,,12,21
 Fransisco Sarafina,J8047/020,,,,13,4,,,31,,,32,0,11,15
-Fredrick Linda,J8047/021,,,,8,3,,,37,,,16,,,14
+Fredrick Linda,J8047/021,,,,8,3,,,37,,,16,0,,14
 Gedeon Rhoda,J8047/022,,,,15,7,,,24,,,20,6,6,14
 Harry Esther,J8047/023,,,,22,5,,,34,,,19,,7,14
 Isaac Lucy,J8047/024,,,,14,,,,N,,,,2,4,13
@@ -28,7 +28,7 @@ Jauzale Mervis,J8047/026,,,,19,5,,,35,,,26,7,7,17
 Jefter Linly,J8047/027,,,,35,31,,,44,,,28,,10,
 Kanyangala Loice,J8047/028,,,,,,,,N,,,,,,
 Lackson Tomaida,J8047/029,,,,23,6,,,27,,,,1,18,17
-Lembani Lucy,J8047/030,,,,35,11,,,51,,,,,8,30
+Lembani Lucy,J8047/030,,,,35,11,,,51,,,,3,8,30
 Levison Tiyamike,J8047/031,,,,,,,,,,,,,,
 Limbikani Florence,J8047/032,,,,22,11,,,58,,,,,8,30
 Lufeyo Anna,J8047/033,,,,9,6,,,21,,,25,13,5,
@@ -38,7 +38,7 @@ Malata rosemary,J8047/036,,,,14,15,,,33,,,36,,8,30
 Marion Memory,J8047/037,,,,43,37,,,41,,,27,6,8,34
 Matias Maria,J8047/038,,,,,,,,N,,,,,,
 Maulana Leticia,J8047/039,,,,,16,,,42,,,19,,2,29
-Maxwell Tamala,J8047/040,,,,16,7,,,26,,,9,,8,10
+Maxwell Tamala,J8047/040,,,,16,7,,,26,,,9,9,8,10
 Nicholas Esther,J8047/041,,,,21,25,,,46,,,32,2,6,28
 Noel Hannah,J8047/042,,,,7,3,,,33,,,,,5,14
 Paul Lifosina,J8047/043,,,,9,6,,,25,,,6,2,9,14
@@ -49,7 +49,7 @@ Phiri Georgina,J8047/047,,,,14,,,,34,,,,,,12
 Phiri Mercy,J8047/048,,,,19,6,,,31,,,25,,10,30
 Samuel Silivia,J8047/049,,,,11,,,,31,,,,,,7
 Spriano Merina,J8047/050,,,,27,18,,,31,,,23,,14,24
-Thepo Faith,J8047/051,,,,30,42,,,41,,,45,,8,55
+Thepo Faith,J8047/051,,,,30,42,,,41,,,45,8,8,55
 Thomas Georgina,J8047/052,,,,25,15,,,51,,,31,,8,25
 Velentino Doreen,J8047/053,,,,,,,,45,,,,8,13,33
 Alfred Henry,J8047/054,,,,22,6,,,38,,,13,2,5,30
@@ -59,7 +59,7 @@ Banda Andrew,J8047/057,,,,,,,,N,,,,,,
 Banda Elijah,J8047/058,,,,15,4,,,37,,,17,,3,10
 Banda Emmanuel,J8047/059,,,,26,26,,,37,,,16,2,8,16
 Banda Humble,J8047/060,,,,19,10,,,47,,,16,,3,12
-Banda Onex,J8047/061,,,,40,15,,,32,,,42,,10,27
+Banda Onex,J8047/061,,,,40,15,,,32,,,42,8,10,27
 Chilimba Noel,J8047/062,,,,36,,,,N,,,,,,21
 Chiwudzu Transisyo,J8047/063,,,,,,,,N,,,,,,
 Chiwutsi Steveen,J8047/064,,,,36,43,,,N,,,27,,12,40
@@ -80,21 +80,21 @@ Innocent Harry,J8047/078,,,,41,14,,,45,,,52,6,7,30
 Jordawe Mazuzo,J8047/079,,,,37,35,,,45,,,54,,10,40
 Josephy Thandizo,J8047/080,,,,,,,,,,,,,,
 Kalonjere Pemphero,J8047/081,,,,,12,,,25,,,23,,6,10
-Kasambala Tilinaye,J8047/082,,,,24,13,,,50,,,23,,3,25
+Kasambala Tilinaye,J8047/082,,,,24,13,,,50,,,23,15,3,25
 Lawrence Keston,J8047/083,,,,,,,,N,,,,,,
 Lawrence Louis,J8047/084,,,,34,15,,,46,,,,25,8,29
 Lenard Paul,J8047/085,,,,32,6,,,43,,,14,4,12,30
 Louis Taulino,J8047/086,,,,31,,,,22,,,37,8,12,27
 Majid Ashaf,J8047/087,,,,,22,,,44,,,51,,16,40
-Makhalidwe Mathews,J8047/088,,,,41,25,,,51,,,41,,12,29
-Maliseni Nicholas,J8047/089,,,,44,23,,,34,,,24,,10,34
+Makhalidwe Mathews,J8047/088,,,,41,25,,,51,,,41,12,12,29
+Maliseni Nicholas,J8047/089,,,,44,23,,,34,,,24,10,10,34
 Marko Owen,J8047/090,,,,8,,,,N,,,,,,
 Marko Samson,J8047/091,,,,35,,,,N,,,,,6,
 Mazuzo Petro,J8047/092,,,,,19,,,42,,,48,16,,15
 Mbewe Chikondi,J8047/093,,,,,,,,36,,,36,2,13,28
 Mikayele Owen,J8047/094,,,,55,65,,,53,,,71,18,15,60
 Nason Comish,J8047/095,,,,31,18,,,42,,,40,,7,25
-Nelson Ibrahim,J8047/096,,,,,22,,,40,,,34,,9,25
+Nelson Ibrahim,J8047/096,,,,,22,,,40,,,34,2,9,25
 Nicholas Delicious,J8047/097,,,,16,7,,,36,,,16,,6,8
 Nicholas Holesten J.,J8047/098,,,,26,8,,,34,,,,5,10,21
 Nicholas John,J8047/099,,,,15,,,,39,,,22,,,28
@@ -109,7 +109,7 @@ Said Thokozani,J8047/107,,,,,,,,N,,,,,,
 Salijeni Harvey,J8047/108,,,,,,,,,,,,,,
 Samuel Davison,J8047/109,,,,45,45,,,40,,,47,10,12,52
 Sandifore Jacob,J8047/110,,,,,,,,,,,,,,
-Soko Fatsani,J8047/111,,,,,,,,44,,,23,,14,36
+Soko Fatsani,J8047/111,,,,,,,,44,,,23,12,14,36
 Spriano Limbikani,J8047/112,,,,44,20,,,49,,,13,,,23
 Spriano Loyd,J8047/113,,,,17,,,,N,,,24,4,4,
 Tobias Jimmy,J8047/114,,,,36,29,,,48,,,36,,,46
