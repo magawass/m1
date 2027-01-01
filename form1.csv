@@ -1,6 +1,6 @@
 STUDENT'S NAME,Exam Number,Sex,Date of Birth,SN,Agriculture,Bible Knowledge,Biology,Chemistry,Chichewa,English,Geography,History,Mathematics,Physics,Social/Life
 Alfred Memory,J8047/001,,,,16,14,,,26,,,12,,8,20
-Andiseno Vanessa,J8047/002,,,,22,5,,,33,,,28,,7,19
+Andiseno Vanessa,J8047/002,,,,22,5,,,33,,,28,0,7,19
 Banda Edina,J8047/003,,,,12,,,,30,,,,,,3
 Banda Lucia,J8047/004,,,,,6,,,28,,,13,,10,7
 Banda Mervis,J8047/005,,,,21,,,,30,,,17,,11,14
@@ -16,7 +16,7 @@ Chonthiko Joice,J8047/014,,,,17,,,,34,,,16,7,6,30
 Davison Jenifer,J8047/015,,,,19,20,,,24,,,21,,,12
 Dickson Bester,J8047/016,,,,16,22,,,58,,,20,,8,29
 Dominic Trizer,J8047/017,,,,14,11,,,39,,,20,,9,
-Edwin Alinet,J8047/018,,,,33,23,,,33,,,31,,8,25
+Edwin Alinet,J8047/018,,,,33,23,,,33,,,31,12,8,25
 Ferenad Brenda,J8047/019,,,,22,,,,46,,,38,,12,21
 Fransisco Sarafina,J8047/020,,,,13,4,,,31,,,32,,11,15
 Fredrick Linda,J8047/021,,,,8,3,,,37,,,16,,,14
@@ -24,10 +24,10 @@ Gedeon Rhoda,J8047/022,,,,15,7,,,24,,,20,,6,14
 Harry Esther,J8047/023,,,,22,5,,,34,,,19,,7,14
 Isaac Lucy,J8047/024,,,,14,,,,N,,,,,4,13
 Isaac Martha,J8047/025,,,,47,38,,,54,,,44,,6,35
-Jauzale Mervis,J8047/026,,,,19,5,,,35,,,26,,7,17
+Jauzale Mervis,J8047/026,,,,19,5,,,35,,,26,7,7,17
 Jefter Linly,J8047/027,,,,35,31,,,44,,,28,,10,
 Kanyangala Loice,J8047/028,,,,,,,,N,,,,,,
-Lackson Tomaida,J8047/029,,,,23,6,,,27,,,,,18,17
+Lackson Tomaida,J8047/029,,,,23,6,,,27,,,,1,18,17
 Lembani Lucy,J8047/030,,,,35,11,,,51,,,,,8,30
 Levison Tiyamike,J8047/031,,,,,,,,,,,,,,
 Limbikani Florence,J8047/032,,,,22,11,,,58,,,,,8,30
@@ -35,7 +35,7 @@ Lufeyo Anna,J8047/033,,,,9,6,,,21,,,25,13,5,
 Lufeyo Rabecca,J8047/034,,,,17,6,,,24,,,13,,5,10
 Lungu Magret,J8047/035,,,,,,,,41,,,,,10,
 Malata rosemary,J8047/036,,,,14,15,,,33,,,36,,8,30
-Marion Memory,J8047/037,,,,43,37,,,41,,,27,,8,34
+Marion Memory,J8047/037,,,,43,37,,,41,,,27,6,8,34
 Matias Maria,J8047/038,,,,,,,,N,,,,,,
 Maulana Leticia,J8047/039,,,,,16,,,42,,,19,,2,29
 Maxwell Tamala,J8047/040,,,,16,7,,,26,,,9,,8,10
@@ -52,7 +52,7 @@ Spriano Merina,J8047/050,,,,27,18,,,31,,,23,,14,24
 Thepo Faith,J8047/051,,,,30,42,,,41,,,45,,8,55
 Thomas Georgina,J8047/052,,,,25,15,,,51,,,31,,8,25
 Velentino Doreen,J8047/053,,,,,,,,45,,,,,13,33
-Alfred Henry,J8047/054,,,,22,6,,,38,,,13,,5,30
+Alfred Henry,J8047/054,,,,22,6,,,38,,,13,2,5,30
 Andrew Frank,J8047/055,,,,,,,,N,,,,,,
 Anthony Samuel,J8047/056,,,,43,20,,,42,,,53,,15,
 Banda Andrew,J8047/057,,,,,,,,N,,,,,,
@@ -76,14 +76,14 @@ Felix Acklass,J8047/074,,,,32,16,,,24,,,29,,10,20
 Felix Emmanuel,J8047/075,,,,31,,,,38,,,27,,,22
 Gedeon Harry,J8047/076,,,,40,19,,,46,,,25,,5,17
 George Fransisco,J8047/077,,,,34,,,,43,,,42,,,40
-Innocent Harry,J8047/078,,,,41,14,,,45,,,52,,7,30
+Innocent Harry,J8047/078,,,,41,14,,,45,,,52,6,7,30
 Jordawe Mazuzo,J8047/079,,,,37,35,,,45,,,54,,10,40
 Josephy Thandizo,J8047/080,,,,,,,,,,,,,,
 Kalonjere Pemphero,J8047/081,,,,,12,,,25,,,23,,6,10
 Kasambala Tilinaye,J8047/082,,,,24,13,,,50,,,23,,3,25
 Lawrence Keston,J8047/083,,,,,,,,N,,,,,,
 Lawrence Louis,J8047/084,,,,34,15,,,46,,,,,8,29
-Lenard Paul,J8047/085,,,,32,6,,,43,,,14,,12,30
+Lenard Paul,J8047/085,,,,32,6,,,43,,,14,4,12,30
 Louis Taulino,J8047/086,,,,31,,,,22,,,37,,12,27
 Majid Ashaf,J8047/087,,,,,22,,,44,,,51,,16,40
 Makhalidwe Mathews,J8047/088,,,,41,25,,,51,,,41,,12,29
@@ -101,7 +101,7 @@ Nicholas John,J8047/099,,,,15,,,,39,,,22,,,28
 Petro Maxwell,J8047/100,,,,,,,,49,,,23,,,24
 Phillip Martin,J8047/101,,,,50,49,,,70,,,58,,11,36
 Phiri Cosmas,J8047/102,,,,37,35,,,37,,,52,,6,33
-Phiri Daniel,J8047/103,,,,28,17,,,43,,,42,,5,15
+Phiri Daniel,J8047/103,,,,28,17,,,43,,,42,20,5,15
 Phiri Elija,J8047/104,,,,,,,,,,,,,,
 Phiri Josophat,J8047/105,,,,26,17,,,41,,,15,,6,19
 Richard Malison,J8047/106,,,,30,,,,43,,,26,,6,31
@@ -111,7 +111,7 @@ Samuel Davison,J8047/109,,,,45,45,,,40,,,47,,12,52
 Sandifore Jacob,J8047/110,,,,,,,,,,,,,,
 Soko Fatsani,J8047/111,,,,,,,,44,,,23,,14,36
 Spriano Limbikani,J8047/112,,,,44,20,,,49,,,13,,,23
-Spriano Loyd,J8047/113,,,,17,,,,N,,,24,,4,
+Spriano Loyd,J8047/113,,,,17,,,,N,,,24,4,4,
 Tobias Jimmy,J8047/114,,,,36,29,,,48,,,36,,,46
 Transisiyo Fredrick,J8047/115,,,,,18,,,30,,,51,,14,27
 William Hope,J8047/116,,,,34,,,,40,,,44,,11,33
